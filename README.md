@@ -235,6 +235,9 @@ How I run Claude, Codex, and Copilot as one team across a dozen repositories, wr
 |---|---|
 | **[Department of Internal Arguments](https://github.com/ChiefGyk3D/department-of-internal-arguments)** | Shared AI agent personas and the domain knowledge they load, written once and generated for Claude Code, GitHub Copilot, ChatGPT, and local models. Four process roles (implementer, reviewer, adversarial reviewer, transcriber) plus six domain packs you name per dispatch, because twelve personas change too many variables at once to ever tell which one helped. The name is the design: the best thing a second agent can do for the first one is disagree with it. Includes a pilot with real numbers, including a same-tier reviewer that approved work an external adversarial review then broke. |
 | **[Scrum Around and Find Out](https://github.com/ChiefGyk3D/scrum-around-and-find-out)** | A GitHub Project defined as code (`board.yaml`, applied and kept current by an Action and the `safo` CLI), agent routing from one maintainer's measurements that recommends an agent and dispatches nothing, and a playbook plus lessons wiki on why the team is run this way and what broke. Bring your own GitHub App, no PAT. |
+| **[FAFO](https://github.com/ChiefGyk3D/FAFO)** | Framework Activity & Flow Observability. Your agents fuck around. You find out. |
+| **[Strategic Herding of IT Tasks](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks)** | A portable, provider-neutral harness of roles, packs, and habits for people new to working with AI assistants. |
+| **[Fit, Measure, Leak](https://github.com/ChiefGyk3D/fml-local-models)** | Code-scored fit, context, capability, and security tests for local LLMs on consumer GPUs. |
 
 ### <a name="-linux-desktop-hardware--infrastructure"></a>Linux desktop, hardware & infrastructure
 
@@ -254,6 +257,9 @@ Fixes and infrastructure for the systems I actually run, so the next person does
 | **[Pipewire Sink](https://github.com/ChiefGyk3D/pipewire_sink)** | Lightweight PipeWire audio sink switcher. Manage and switch between output devices without digging through a settings panel. |
 | **[Split Tunnel Switch](https://github.com/ChiefGyk3D/split_tunnel_switch)** | Routes specific applications through different network interfaces or VPN connections. |
 | **[Kdenlive Tweaks](https://github.com/ChiefGyk3D/kdenlive-tweaks)** | Setup scripts and configuration for Kdenlive on Linux with GPU acceleration and speech-to-text, tuned for an actual video production workflow rather than a default install. |
+| **[TUXEDO Pop!_OS Setup](https://github.com/ChiefGyk3D/tuxedo-popos-setup)** | Configurable, idempotent Pop!_OS workstation setup and hardware fixes for the TUXEDO Stellaris Slim 16 AMD. |
+| **[Uplink Flip](https://github.com/ChiefGyk3D/uplink-flip)** | One command to make a cellular modem the primary route on Linux with NetworkManager, and flip back. |
+| **[Homelab Backup Tools](https://github.com/ChiefGyk3D/homelab-backup-tools)** | Backup tools and scripts for a UniFi Pi, pfSense, NAS and S3 copies, freshness metrics, and restore notes. |
 
 ### <a name="-gaming-on-linux"></a>Gaming on Linux
 
