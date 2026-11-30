@@ -257,9 +257,7 @@ Fixes and infrastructure for the systems I actually run, so the next person does
 | **[Pipewire Sink](https://github.com/ChiefGyk3D/pipewire_sink)** | Lightweight PipeWire audio sink switcher. Manage and switch between output devices without digging through a settings panel. |
 | **[Split Tunnel Switch](https://github.com/ChiefGyk3D/split_tunnel_switch)** | Routes specific applications through different network interfaces or VPN connections. |
 | **[Kdenlive Tweaks](https://github.com/ChiefGyk3D/kdenlive-tweaks)** | Setup scripts and configuration for Kdenlive on Linux with GPU acceleration and speech-to-text, tuned for an actual video production workflow rather than a default install. |
-| **[TUXEDO Pop!_OS Setup](https://github.com/ChiefGyk3D/tuxedo-popos-setup)** | Configurable, idempotent Pop!_OS workstation setup and hardware fixes for the TUXEDO Stellaris Slim 16 AMD. |
 | **[Uplink Flip](https://github.com/ChiefGyk3D/uplink-flip)** | One command to make a cellular modem the primary route on Linux with NetworkManager, and flip back. |
-| **[Homelab Backup Tools](https://github.com/ChiefGyk3D/homelab-backup-tools)** | Backup tools and scripts for a UniFi Pi, pfSense, NAS and S3 copies, freshness metrics, and restore notes. |
 
 ### <a name="-gaming-on-linux"></a>Gaming on Linux
 
