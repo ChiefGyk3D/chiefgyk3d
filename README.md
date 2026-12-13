@@ -164,7 +164,7 @@ flowchart TB
 
 ## <a name="-open-source-projects"></a><img src="./profile/brand/bar.svg" height="22" alt=""> Open-Source Projects
 
-Grouped by what they're for. Every row is a repo you can clone today, including the ones that currently contain designs rather than working code.
+Grouped by what they're for. Every entry is a repo you can clone today, including the ones that currently contain designs rather than working code.
 
 ### <a name="featured-projects"></a>Featured projects
 
@@ -180,7 +180,7 @@ Grouped by what they're for. Every row is a repo you can clone today, including 
 <a href="https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks"><img src="./profile/brand/tiles/tile-strategic-herding-of-it-tasks.svg" alt="Strategic Herding of IT Tasks: A portable, provider-neutral harness of roles, packs, and habits for people new to working with AI assistants." width="276"/></a>
 </p>
 
-<sub>The full list is in the tables below, grouped by what each project is for.</sub>
+<sub>The full list is in the lists below, grouped by what each project is for.</sub>
 
 ### <a name="-ham-radio-rf--time"></a>Ham radio, RF & time
 
