@@ -1,0 +1,13 @@
+flowchart TB
+    me["Me + Twingate client"]:::you --> tg["Twingate<br/>per-resource access"]:::ctrl
+    conn["Connectors in a DO VPC<br/>outbound only"]:::cloud --> tg
+    me == "end-to-end encrypted" ==> conn
+    net["The internet"]:::ext -. "nothing listening" .-x conn
+    pr["PR + CI"]:::ctrl --> sl["Spacelift<br/>plan, confirm, apply"]:::ctrl --> conn
+    dp["Doppler"]:::secret --> sl
+
+    classDef you fill:#132a1f,stroke:#4ade80,color:#dcfce7
+    classDef ext fill:#3b1d1d,stroke:#f87171,color:#fde2e2
+    classDef ctrl fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
+    classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
+    classDef secret fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
