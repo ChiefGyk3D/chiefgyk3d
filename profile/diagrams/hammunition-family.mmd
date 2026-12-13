@@ -1,0 +1,9 @@
+flowchart TB
+    subgraph engine["Hammunition"]
+        direction TB
+        console["hammunition console<br/>full-screen TUI"] --> cli["hammunition<br/>engine + YAML catalog"]
+    end
+    tray["Hammunition Devices<br/>Plasma / Qt tray applet"] --> engine
+    bunker["Hammunition Bunker<br/>LAN mirror on your NAS"] --> engine
+    engine --> tether["GPS tether<br/>gpsd to NMEA on loopback"]
+    engine --> hill["Hammunition Hill<br/>operating-position dashboard"]

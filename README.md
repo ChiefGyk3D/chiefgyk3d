@@ -138,21 +138,9 @@ This is where I build things, break them, test security tooling, practice incide
 
 <sub>Stars measure attention, not use. The chart is regenerated in that repo and pulled from it, with the as-of date printed in the picture; the <a href="https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Repository-Growth">Repository growth</a> page has the numbers as a table.</sub>
 
-```mermaid
-flowchart TB
-    me["Me + Twingate client"]:::you --> tg["Twingate<br/>per-resource access"]:::ctrl
-    conn["Connectors in a DO VPC<br/>outbound only"]:::cloud --> tg
-    me == "end-to-end encrypted" ==> conn
-    net["The internet"]:::ext -. "nothing listening" .-x conn
-    pr["PR + CI"]:::ctrl --> sl["Spacelift<br/>plan, confirm, apply"]:::ctrl --> conn
-    dp["Doppler"]:::secret --> sl
+<p align="center"><img src="./profile/diagrams/clouds-against-humanity.png" alt="Diagram: you reach the connectors in a DigitalOcean VPC through Twingate per-resource access, end-to-end encrypted. The connectors only make outbound connections, so nothing on the internet is listening. Changes go through a pull request and CI to Spacelift (plan, confirm, apply), with secrets from Doppler." width="560"/></p>
 
-    classDef you fill:#132a1f,stroke:#4ade80,color:#dcfce7
-    classDef ext fill:#3b1d1d,stroke:#f87171,color:#fde2e2
-    classDef ctrl fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
-    classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
-    classDef secret fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
-```
+<sub>Diagram source: <a href="./profile/diagrams/clouds-against-humanity.mmd">clouds-against-humanity.mmd</a></sub>
 
 **The wiki is the real point.** Lessons, flowcharts, exercises, the threat model, and the things that broke the first time. Reading and exercises are free and always will be.
 
@@ -188,17 +176,9 @@ The **Hammunition** family turns a stock Debian-family install into an amateur r
 
 The whole family lives under the [Renegade Penguin](https://github.com/Renegade-Penguin) organization now, because one shared project board and org-wide security settings beat several repos hanging off my personal account, and because a bus factor of one is a problem I'd rather fix before somebody shows up wanting to help maintain it.
 
-```mermaid
-flowchart TB
-    subgraph engine["Hammunition"]
-        direction TB
-        console["hammunition console<br/>full-screen TUI"] --> cli["hammunition<br/>engine + YAML catalog"]
-    end
-    tray["Hammunition Devices<br/>Plasma / Qt tray applet"] --> engine
-    bunker["Hammunition Bunker<br/>LAN mirror on your NAS"] --> engine
-    engine --> tether["GPS tether<br/>gpsd to NMEA on loopback"]
-    engine --> hill["Hammunition Hill<br/>operating-position dashboard"]
-```
+<p align="center"><img src="./profile/diagrams/hammunition-family.png" alt="Diagram: the Hammunition engine (YAML catalog) has a full-screen console on top. Hammunition Devices (tray applet) and Hammunition Bunker (LAN mirror on your NAS) talk to the engine. The engine feeds the GPS tether (gpsd to NMEA on loopback) and Hammunition Hill (operating-position dashboard)." width="560"/></p>
+
+<sub>Diagram source: <a href="./profile/diagrams/hammunition-family.mmd">hammunition-family.mmd</a></sub>
 
 - **[Hammunition](https://github.com/Renegade-Penguin/Hammunition)**: Turns an existing Debian-family install into a full amateur radio, SDR, and RF experimentation workstation. A declarative YAML catalog of software and hardware kept strictly separate from the Python engine that installs it: idempotent, `--dry-run` accurate, with a transaction log and honest per-distro capability reporting. Targets Parrot OS, Debian, Ubuntu, Kali, and Raspberry Pi OS. Ships its own full-screen terminal front end, `hammunition console`, which shows what is installed, what is wrong, and what to do next, and runs the engine's own commands for you with every action shown before it runs. <sub>Close to beta.</sub>
 - **[Hammunition Hill](https://github.com/Renegade-Penguin/hammunition-hill)**: Hammunition builds the shack computer; Hill is what you put on the monitor above it, the high ground you watch the bands from. Six dashboards and twenty-eight panels that run on your own machine, on your own network, and talk to nobody you did not name. A collector polls on a fixed schedule and writes atomic JSON; the web server only ever reads bytes off disk, so no inbound request can steer an outbound fetch. Propagation, space weather, alerts, satellites, and callsign lookup.
